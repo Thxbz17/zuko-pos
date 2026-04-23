@@ -1,0 +1,4 @@
+- admin should be able to save/print receipts of previous sales
+- only admin should have access to settings
+- cashiers should enter name after signing into app so it can be referenced on receipts and in the app if needed.
+- app should be accessible via link to other devices for testing
